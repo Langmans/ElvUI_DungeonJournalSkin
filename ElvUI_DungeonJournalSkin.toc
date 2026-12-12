@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: |cff1784d1ElvUI|r Dungeon Journal Skin
+## Notes: ElvUI's look for Exehn's Dungeon Journal: its windows, menus, lists, buttons and quest pages, with Eltruism's or WindTools' shadows.
+## Author: Langmans
+## Version: @project-version@
+## RequiredDeps: ElvUI
+## OptionalDeps: ForeverDungeonJournal, ElvUI_EltreumUI, ElvUI_WindTools, WoWUnit
+## X-License: MIT
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+
+Locales\enUS.lua
+Core.lua
+Shadow.lua
+Watch.lua
+Skin.lua
+Look.lua
+Journal.lua
+Options.lua
+
+#@debug@
+InGame\Tests.lua
+#@end-debug@
