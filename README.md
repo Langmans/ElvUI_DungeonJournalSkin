@@ -40,6 +40,7 @@ The journal has no skin API. It keeps its namespace in the global `ForeverDungeo
 - `Look.lua` replaces the colours in the journal's `THEMES`, answers for its `IsDarkMode` (which also
   turns the ink of the quest pages light) and gives its font objects ElvUI's font file.
 - `Journal.lua` lists the windows and hides the parchment and other art of the main window.
+- `Debug.lua` logs what the plugin finds, with _DebugLog installed: a tab of its own under `/dl`.
 
 Everything is painted again after `E:UpdateMedia` and after an option changes.
 

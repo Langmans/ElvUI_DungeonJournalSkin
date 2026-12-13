@@ -4,12 +4,13 @@
 ## Author: Langmans
 ## Version: @project-version@
 ## RequiredDeps: ElvUI
-## OptionalDeps: ForeverDungeonJournal, ElvUI_EltreumUI, ElvUI_WindTools, WoWUnit
+## OptionalDeps: ForeverDungeonJournal, ElvUI_EltreumUI, ElvUI_WindTools, WoWUnit, _DebugLog
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 
 Locales\enUS.lua
 Core.lua
+Debug.lua
 Shadow.lua
 Watch.lua
 Skin.lua

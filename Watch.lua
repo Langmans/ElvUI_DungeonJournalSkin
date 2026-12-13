@@ -51,7 +51,10 @@ end
 local function look()
     for i = #awaited, 1, -1 do
         local frame = awaited[i].owner[awaited[i].key] --[[@as Frame?]]
-        if frame then table.remove(awaited, i).found(frame) end
+        if frame then
+            ns.Log("found", awaited[i].key)
+            table.remove(awaited, i).found(frame)
+        end
     end
     for i = 1, #watched do
         local entry = watched[i]

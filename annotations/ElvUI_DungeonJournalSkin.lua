@@ -195,6 +195,13 @@ WindTools = nil
 ---@field Tab fun(tab: Frame)
 ---@field Refresh fun()
 
+---_DebugLog's global (a window of log tabs); nil when it is not loaded.
+---@class DebugLogApi
+---@field DebugLog fun(tab: string, format: string, ...: string) adds a line to the tab, made on first use
+
+---@type DebugLogApi?
+DLAPI = nil
+
 ---The addon's private namespace, shared by its files.
 ---@class DungeonJournalSkinNamespace
 ---@field NAME string
@@ -207,3 +214,4 @@ WindTools = nil
 ---@field Skin DungeonJournalSkinSkin
 ---@field Look {Start: fun(), Fonts: fun()}
 ---@field Journal {Start: fun()}
+---@field Log fun(category: string, text: string, problem: string?)

@@ -41,7 +41,11 @@ function M:Initialize()
     LibStub("LibElvUIPlugin-1.0"):RegisterPlugin(NAME, ns.InsertOptions)
     self:SecureHook(E, "UpdateMedia", "MediaChanged")
     local journal = _G.ForeverDungeonJournal_NS
-    if not journal then return end
+    if not journal then
+        ns.Log("start", "Dungeon Journal", "not loaded")
+        return
+    end
+    ns.Log("start", "Dungeon Journal found")
     ns.FDJ = journal
     ns.Look.Start()
     ns.Journal.Start()
