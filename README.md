@@ -3,6 +3,10 @@
 An ElvUI plugin that puts Exehn's **Dungeon Journal** (`ForeverDungeonJournal`) in ElvUI's look, for
 WoW: Forever.
 
+> [!NOTE]
+> **Inspiration:** I use Exehn's Dungeon Journal in an ElvUI interface and wanted it to look like
+> the rest of it.
+
 - **Windows**: the journal, its options, the run log, the run tracker, and the menus and popups.
 - **Lists and buttons**: flat rows, ElvUI's buttons, tabs, check boxes, text boxes, scroll bars and
   status bars. What is picked or under the pointer is in ElvUI's value colour.
