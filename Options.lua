@@ -29,7 +29,7 @@ end
 ---The shadow switch does something only with Eltruism or WindTools loaded.
 ---@return boolean
 local function noShadow()
-    return not ns.Shadow.AddonLoaded()
+    return not LibStub("LibElvLook-1.0"):HasShadowAddon()
 end
 
 ---Adds the page; LibElvUIPlugin calls it once ElvUI_Options is loaded.

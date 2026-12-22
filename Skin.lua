@@ -6,6 +6,7 @@
 local _, ns = ... ---@type string, DungeonJournalSkinNamespace
 local E = ElvUI[1]
 local S = E:GetModule("Skins") ---@type ElvUISkins
+local look = LibStub("LibElvLook-1.0") ---@type LibElvLook
 
 local Skin = {}
 ns.Skin = Skin
@@ -150,7 +151,7 @@ local function paintPanel(frame, panel)
     frame:SetTemplate(panel.button and "Default" or "Transparent", nil, true)
     painting = false
     paintColors(frame, panel)
-    if panel.window then ns.Shadow.Update(frame) end
+    if panel.window then look:SetShadow(frame, ns.db().shadow) end
 end
 
 ---@param frame Frame

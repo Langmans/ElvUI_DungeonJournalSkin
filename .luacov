@@ -12,6 +12,7 @@ return {
         "^Locales/",
     },
     -- InGame/ holds the WoWUnit tests: tests, not code under test.
-    exclude = { "tests/", "annotations/", "InGame/" },
+    -- Libs/ holds the .pkgmeta externals, which have tests of their own.
+    exclude = { "tests/", "annotations/", "InGame/", "Libs/" },
     includeuntestedfiles = { "Locales" },
 }

@@ -19,10 +19,11 @@
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 
+Libs\LibElvLook-1.0\lib.xml
+
 Locales\enUS.lua
 Core.lua
 Debug.lua
-Shadow.lua
 Watch.lua
 Skin.lua
 Look.lua

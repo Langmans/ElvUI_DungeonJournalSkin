@@ -276,8 +276,15 @@ function NewClient(opts)
             end,
         },
     }
-    function LibStub(libName)
-        return assert(libs[libName], "no library " .. libName)
+    -- The libraries in Libs/ register themselves, as with the real LibStub.
+    LibStub = setmetatable({}, {
+        __call = function(_, libName)
+            return assert(libs[libName], "no library " .. libName)
+        end,
+    })
+    function LibStub:NewLibrary(libName)
+        libs[libName] = {}
+        return libs[libName]
     end
 
     -- ElvUI: the engine, its profile defaults (P) and media.

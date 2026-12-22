@@ -64,8 +64,7 @@ ElvUI = nil
 ---Blizzard's templates give the frames the plugin knows them by.
 ---@class Frame
 ---@field SetTemplate fun(self: Frame, template: string?, glossTex: (boolean|string)?, ignoreUpdates: boolean?)
----@field CreateShadow fun(self: Frame, size: number?)
----@field shadow? Frame the shadow CreateShadow made
+---@field shadow? Frame the shadow LibElvLook made
 ---@field iborder? Frame ElvUI's inner border, without its pixel mode
 ---@field oborder? Frame ElvUI's outer border, without its pixel mode
 ---@field backdropInfo? table BackdropTemplate's, while it has a backdrop
@@ -112,32 +111,11 @@ ForeverDungeonJournal_NS = nil
 ---@class DungeonJournalSettings : Frame
 ---@field fdjNine? Frame the copy of the game's own window border
 
----Eltruism's addon object: ShadowColor colours a shadow CreateShadow made.
----@class EltruismAddon
----@field ShadowColor fun(self: EltruismAddon, shadow: Frame?)
-
----@type EltruismAddon?
-ElvUI_EltreumUI = nil
-
----Eltruism's shadow settings (E.db.ElvUI_EltreumUI.skins.shadow).
----@class EltruismShadowSettings
----@field enable boolean
----@field length number
-
----WindTools' skin settings (E.private.WT.skins).
----@class WindToolsSkinSettings
----@field enable boolean
----@field shadow boolean
-
----@class WindToolsAddon
----@field Modules {Skins: {CreateShadow: fun(self: table, frame: Frame)}}
-
----WindTools' global: { W, F, ... }.
----@class WindToolsGlobal
----@field [1] WindToolsAddon
-
----@type WindToolsGlobal?
-WindTools = nil
+---What the plugin uses of LibElvLook-1.0. Its own annotations in Libs/ are not read: they declare the
+---ElvUI global as maybe absent, which this plugin requires.
+---@class LibElvLook
+---@field HasShadowAddon fun(self: LibElvLook): boolean Eltruism or WindTools is loaded
+---@field SetShadow fun(self: LibElvLook, frame: Frame, wanted: boolean?): boolean
 
 ---The plugin's settings in the profile (Core.lua's P[NAME]).
 ---@class DungeonJournalSkinSettings
@@ -145,13 +123,6 @@ WindTools = nil
 ---@field font boolean ElvUI's font in the journal
 ---@field opaque boolean the windows and menus without ElvUI's see-through alpha
 ---@field shadow boolean Eltruism's or WindTools' shadow round the windows and menus
-
----Shadow.lua.
----@class DungeonJournalSkinShadow
----@field variants {eltruism: string, windtools: string}
----@field AddonLoaded fun(): boolean
----@field Variant fun(): string?
----@field Update fun(frame: Frame)
 
 ---Watch.lua.
 ---@class DungeonJournalSkinWatch
@@ -209,7 +180,6 @@ DLAPI = nil
 ---@field db fun(): DungeonJournalSkinSettings
 ---@field Update fun()
 ---@field InsertOptions fun()
----@field Shadow DungeonJournalSkinShadow
 ---@field Watch DungeonJournalSkinWatch
 ---@field Skin DungeonJournalSkinSkin
 ---@field Look {Start: fun(), Fonts: fun()}

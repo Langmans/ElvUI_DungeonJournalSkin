@@ -4,6 +4,10 @@
 # Personal task notes, kept local: tasks/01-todo, tasks/02-in-progress, tasks/03-done.
 tasks/
 
+# The .pkgmeta externals, fetched by tests/libs.lua, and its cache.
+Libs/
+.cache/
+
 # Test tooling: Lua 5.1 and its rocks (tests/setup-lua.ps1 locally, the leafo actions in CI),
 # the coverage data and reports, and the packager's output.
 .lua/
